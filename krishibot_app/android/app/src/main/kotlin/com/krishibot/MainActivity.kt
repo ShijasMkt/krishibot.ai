@@ -1,4 +1,4 @@
-package com.example.krishibot_app
+package com.krishibot
 
 import io.flutter.embedding.android.FlutterActivity
 
