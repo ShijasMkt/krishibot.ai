@@ -1,85 +1,24 @@
-# =========================
-# Python / Django
-# =========================
-__pycache__/
-*.py[cod]
-*$py.class
+# Flutter-specific rules live in krishibot_app/.gitignore
 
-# Django database
-db.sqlite3
+# Secrets and signing keys
+.env
+.env.*
+*.jks
+*.keystore
+key.properties
+
+# Local databases
+*.sqlite
 *.sqlite3
 
 # Logs
 *.log
 
-# Environment variables
-krishibot_backend/.env
-.env
-.env.*
-
-# Virtual environments
-venv/
-env/
-krishibot_backend/venv/
-
-# Python packaging
-build/
-dist/
-*.egg-info/
-.eggs/
-
-# Static/media (optional)
-staticfiles/
-media/
-
-# =========================
-# Flutter
-# =========================
-krishibot_app/.dart_tool/
-krishibot_app/.packages
-krishibot_app/build/
-krishibot_app/.flutter-plugins
-krishibot_app/.flutter-plugins-dependencies
-krishibot_app/.metadata
-
-# Flutter generated files
-krishibot_app/pubspec.lock
-
-# Android
-krishibot_app/android/.gradle/
-krishibot_app/android/app/build/
-
-# iOS
-krishibot_app/ios/Pods/
-krishibot_app/ios/.symlinks/
-krishibot_app/ios/Flutter/Flutter.framework
-krishibot_app/ios/Flutter/Flutter.podspec
-
-# macOS
-krishibot_app/macos/Flutter/ephemeral/
-
-# Linux
-krishibot_app/linux/flutter/ephemeral/
-
-# Windows
-krishibot_app/windows/flutter/ephemeral/
-
-# =========================
 # IDE
-# =========================
 .vscode/
 .idea/
 *.iml
 
-# =========================
 # OS
-# =========================
 .DS_Store
 Thumbs.db
-
-# =========================
-# Misc
-# =========================
-coverage/
-*.cover
-.cache/
